@@ -36,7 +36,7 @@ export default function App() {
         <ChangeAssessment />
         <section id="ai-at-work" className="scroll-mt-24 border-t border-line py-24 sm:py-32">
           <Container><Reveal><p className="text-[11px] tracking-[.22em] text-accent uppercase">Portfolio Artifact 05 / AIML500</p><h2 className="mt-6 font-display text-4xl sm:text-5xl">AI at Work — Commercial Applications of AI</h2><p className="mt-5 max-w-3xl text-muted">Workshop 6.3 · December 3, 2026 · Jiawen Ji</p></Reveal>
-          <div className="mt-14 grid gap-8 md:grid-cols-2">{[
+          <div className="mt-10"><div className="flex flex-wrap gap-6"><a className="underline" href={`${import.meta.env.BASE_URL}AI_at_Work_6_3_Jiawen_Ji_final.pdf`} target="_blank" rel="noopener noreferrer">View Full Newsletter</a><a className="underline" href={`${import.meta.env.BASE_URL}AI_at_Work_6_3_Jiawen_Ji_final.pdf`} download>Download PDF</a></div><iframe title="AI at Work newsletter preview" src={`${import.meta.env.BASE_URL}AI_at_Work_6_3_Jiawen_Ji_final.pdf`} className="mt-6 h-[700px] w-full rounded-xl border border-line" loading="lazy" /></div><div className="mt-14 grid gap-8 md:grid-cols-2">{[
           ['Introduction','AI can help teams make earlier decisions in logistics, creative production and gaming.'],
           ['Description','A three-page newsletter comparing Blue Yonder order management, Adobe Firefly and Roblox AI tools.'],
           ['Objective','Evaluate commercial AI applications and distinguish adoption figures from measured business outcomes.'],
